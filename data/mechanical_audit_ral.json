@@ -1,0 +1,482 @@
+{
+  "nominal_eu40": {
+    "dt_0020": {
+      "low_top_insert": {
+        "pchip": {
+          "roof": 7.24,
+          "floor": 4.0,
+          "toe": 22.0,
+          "heel_spine": 13.6,
+          "heel_tail": 13.6,
+          "neck_heel": 21.47,
+          "neck_throat": 11.09,
+          "valve_rim": 88.01
+        },
+        "cubic_floor_mm": 2.68,
+        "max_vel": {
+          "vy": 88.8,
+          "vz": 89.6,
+          "vp": 26.9
+        }
+      },
+      "low_top_withdraw": {
+        "pchip": {
+          "roof": 7.15,
+          "floor": 0.0,
+          "toe": 22.0,
+          "heel_spine": 13.5,
+          "heel_tail": 13.5,
+          "neck_heel": 15.82,
+          "neck_throat": 11.09,
+          "valve_rim": 84.01
+        },
+        "cubic_floor_mm": 0.0,
+        "max_vel": {
+          "vy": 88.9,
+          "vz": 90.1,
+          "vp": 24.5
+        }
+      },
+      "high_top_insert": {
+        "pchip": {
+          "roof": 5.92,
+          "floor": 4.0,
+          "toe": 22.0,
+          "heel_spine": 7.02,
+          "heel_tail": 7.02,
+          "neck_heel": 16.56,
+          "neck_throat": 11.09,
+          "valve_rim": 41.01
+        },
+        "cubic_floor_mm": 2.55,
+        "max_vel": {
+          "vy": 84.4,
+          "vz": 111.2,
+          "vp": 35.1
+        }
+      },
+      "high_top_withdraw": {
+        "pchip": {
+          "roof": 7.15,
+          "floor": 0.0,
+          "toe": 22.0,
+          "heel_spine": 8.3,
+          "heel_tail": 8.3,
+          "neck_heel": 11.6,
+          "neck_throat": 11.09,
+          "valve_rim": 37.01
+        },
+        "cubic_floor_mm": 0.0,
+        "max_vel": {
+          "vy": 88.8,
+          "vz": 111.3,
+          "vp": 29.5
+        }
+      }
+    },
+    "dt_0025": {
+      "low_top_insert": {
+        "pchip": {
+          "roof": 7.24,
+          "floor": 4.0,
+          "toe": 22.0,
+          "heel_spine": 13.98,
+          "heel_tail": 13.98,
+          "neck_heel": 22.22,
+          "neck_throat": 11.09,
+          "valve_rim": 88.01
+        },
+        "cubic_floor_mm": 2.68,
+        "max_vel": {
+          "vy": 88.8,
+          "vz": 89.5,
+          "vp": 26.9
+        }
+      },
+      "low_top_withdraw": {
+        "pchip": {
+          "roof": 7.16,
+          "floor": 0.0,
+          "toe": 22.0,
+          "heel_spine": 13.35,
+          "heel_tail": 13.35,
+          "neck_heel": 16.41,
+          "neck_throat": 11.09,
+          "valve_rim": 84.01
+        },
+        "cubic_floor_mm": 0.0,
+        "max_vel": {
+          "vy": 88.9,
+          "vz": 90.0,
+          "vp": 24.5
+        }
+      },
+      "high_top_insert": {
+        "pchip": {
+          "roof": 5.92,
+          "floor": 4.0,
+          "toe": 22.0,
+          "heel_spine": 6.66,
+          "heel_tail": 6.66,
+          "neck_heel": 16.49,
+          "neck_throat": 11.09,
+          "valve_rim": 41.01
+        },
+        "cubic_floor_mm": 2.55,
+        "max_vel": {
+          "vy": 84.4,
+          "vz": 111.0,
+          "vp": 35.1
+        }
+      },
+      "high_top_withdraw": {
+        "pchip": {
+          "roof": 7.16,
+          "floor": 0.0,
+          "toe": 22.0,
+          "heel_spine": 8.3,
+          "heel_tail": 8.3,
+          "neck_heel": 11.57,
+          "neck_throat": 11.09,
+          "valve_rim": 37.01
+        },
+        "cubic_floor_mm": 0.0,
+        "max_vel": {
+          "vy": 88.8,
+          "vz": 111.3,
+          "vp": 29.5
+        }
+      }
+    }
+  },
+  "baseline_150_120": {
+    "high_top_insert": {
+      "roof": 5.92,
+      "floor": 4.0,
+      "toe": 22.0,
+      "heel_spine": 0.4,
+      "heel_tail": 0.4,
+      "neck_heel": 3.15,
+      "neck_throat": 28.25,
+      "valve_rim": 6.01
+    },
+    "high_top_withdraw": {
+      "roof": 7.15,
+      "floor": 0.0,
+      "toe": 22.0,
+      "heel_spine": -0.49,
+      "heel_tail": -0.49,
+      "neck_heel": -1.89,
+      "neck_throat": 28.25,
+      "valve_rim": 2.01
+    }
+  },
+  "multi_size_brackets": {
+    "EU36_CHN230": {
+      "low_top_insert": {
+        "roof": 7.16,
+        "floor": 4.0,
+        "toe": 19.69,
+        "heel_spine": 8.11,
+        "heel_tail": 8.11,
+        "neck_heel": 14.4,
+        "neck_throat": 8.79,
+        "valve_rim": 88.01
+      },
+      "low_top_withdraw": {
+        "roof": 7.08,
+        "floor": 0.0,
+        "toe": 19.69,
+        "heel_spine": 8.37,
+        "heel_tail": 8.37,
+        "neck_heel": 9.12,
+        "neck_throat": 8.79,
+        "valve_rim": 84.01
+      },
+      "high_top_insert": {
+        "roof": 4.97,
+        "floor": 4.0,
+        "toe": 19.69,
+        "heel_spine": 0.39,
+        "heel_tail": 0.39,
+        "neck_heel": 11.03,
+        "neck_throat": 8.79,
+        "valve_rim": 41.01
+      },
+      "high_top_withdraw": {
+        "roof": 7.08,
+        "floor": 0.0,
+        "toe": 19.69,
+        "heel_spine": 1.69,
+        "heel_tail": 1.69,
+        "neck_heel": 6.53,
+        "neck_throat": 8.79,
+        "valve_rim": 37.01
+      }
+    },
+    "EU40_CHN250": {
+      "low_top_insert": {
+        "roof": 7.24,
+        "floor": 4.0,
+        "toe": 22.0,
+        "heel_spine": 13.98,
+        "heel_tail": 13.98,
+        "neck_heel": 22.22,
+        "neck_throat": 11.09,
+        "valve_rim": 88.01
+      },
+      "low_top_withdraw": {
+        "roof": 7.16,
+        "floor": 0.0,
+        "toe": 22.0,
+        "heel_spine": 13.35,
+        "heel_tail": 13.35,
+        "neck_heel": 16.41,
+        "neck_throat": 11.09,
+        "valve_rim": 84.01
+      },
+      "high_top_insert": {
+        "roof": 5.92,
+        "floor": 4.0,
+        "toe": 22.0,
+        "heel_spine": 6.66,
+        "heel_tail": 6.66,
+        "neck_heel": 16.49,
+        "neck_throat": 11.09,
+        "valve_rim": 41.01
+      },
+      "high_top_withdraw": {
+        "roof": 7.16,
+        "floor": 0.0,
+        "toe": 22.0,
+        "heel_spine": 8.3,
+        "heel_tail": 8.3,
+        "neck_heel": 11.57,
+        "neck_throat": 11.09,
+        "valve_rim": 37.01
+      }
+    },
+    "EU44_CHN275": {
+      "low_top_insert": {
+        "roof": 7.28,
+        "floor": 4.0,
+        "toe": 23.54,
+        "heel_spine": 18.51,
+        "heel_tail": 18.51,
+        "neck_heel": 26.82,
+        "neck_throat": 12.62,
+        "valve_rim": 88.01
+      },
+      "low_top_withdraw": {
+        "roof": 7.2,
+        "floor": 0.0,
+        "toe": 23.54,
+        "heel_spine": 17.23,
+        "heel_tail": 17.23,
+        "neck_heel": 21.46,
+        "neck_throat": 12.62,
+        "valve_rim": 84.01
+      },
+      "high_top_insert": {
+        "roof": 5.36,
+        "floor": 4.0,
+        "toe": 23.54,
+        "heel_spine": 12.99,
+        "heel_tail": 12.99,
+        "neck_heel": 18.85,
+        "neck_throat": 12.62,
+        "valve_rim": 41.01
+      },
+      "high_top_withdraw": {
+        "roof": 7.2,
+        "floor": 0.0,
+        "toe": 23.54,
+        "heel_spine": 13.2,
+        "heel_tail": 13.2,
+        "neck_heel": 13.87,
+        "neck_throat": 12.62,
+        "valve_rim": 37.01
+      }
+    },
+    "EU36_108mm_verified": {
+      "high_top_insert": {
+        "roof": 4.97,
+        "floor": 4.0,
+        "toe": 19.69,
+        "heel_spine": 2.22,
+        "heel_tail": 2.22,
+        "neck_heel": 11.82,
+        "neck_throat": 2.06,
+        "valve_rim": 41.01
+      },
+      "high_top_withdraw": {
+        "roof": 7.08,
+        "floor": 0.0,
+        "toe": 19.69,
+        "heel_spine": 3.95,
+        "heel_tail": 3.95,
+        "neck_heel": 7.91,
+        "neck_throat": 2.06,
+        "valve_rim": 37.01
+      }
+    }
+  },
+  "monte_carlo_eu40_hightop": {
+    "N": 500,
+    "collision_free_rate_pct": 94.4,
+    "metrics": {
+      "roof": {
+        "mean_mm": 5.83,
+        "sd_mm": 1.25,
+        "p05_mm": 3.73,
+        "min_mm": 1.73,
+        "fail_rate_pct": 0.0
+      },
+      "floor": {
+        "mean_mm": 3.05,
+        "sd_mm": 1.7,
+        "p05_mm": -0.17,
+        "min_mm": -3.45,
+        "fail_rate_pct": 5.6
+      },
+      "toe": {
+        "mean_mm": 21.96,
+        "sd_mm": 1.06,
+        "p05_mm": 20.21,
+        "min_mm": 18.94,
+        "fail_rate_pct": 0.0
+      },
+      "heel_spine": {
+        "mean_mm": 6.9,
+        "sd_mm": 2.3,
+        "p05_mm": 3.26,
+        "min_mm": 1.55,
+        "fail_rate_pct": 0.0
+      },
+      "neck_heel": {
+        "mean_mm": 16.44,
+        "sd_mm": 1.82,
+        "p05_mm": 13.51,
+        "min_mm": 11.81,
+        "fail_rate_pct": 0.0
+      },
+      "neck_throat": {
+        "mean_mm": 11.1,
+        "sd_mm": 1.46,
+        "p05_mm": 8.57,
+        "min_mm": 6.35,
+        "fail_rate_pct": 0.0
+      },
+      "valve_rim": {
+        "mean_mm": 41.0,
+        "sd_mm": 2.52,
+        "p05_mm": 36.91,
+        "min_mm": 33.66,
+        "fail_rate_pct": 0.0
+      }
+    }
+  },
+  "monte_carlo_eu36_hightop": {
+    "N": 500,
+    "collision_free_rate_pct": 65.4,
+    "metrics": {
+      "roof": {
+        "mean_mm": 4.94,
+        "sd_mm": 1.11,
+        "p05_mm": 3.11,
+        "min_mm": 1.43,
+        "fail_rate_pct": 0.0
+      },
+      "floor": {
+        "mean_mm": 3.21,
+        "sd_mm": 1.57,
+        "p05_mm": 0.28,
+        "min_mm": -2.86,
+        "fail_rate_pct": 3.8
+      },
+      "toe": {
+        "mean_mm": 19.63,
+        "sd_mm": 1.04,
+        "p05_mm": 17.83,
+        "min_mm": 17.0,
+        "fail_rate_pct": 0.0
+      },
+      "heel_spine": {
+        "mean_mm": 0.45,
+        "sd_mm": 1.67,
+        "p05_mm": -2.25,
+        "min_mm": -5.82,
+        "fail_rate_pct": 34.4
+      },
+      "neck_heel": {
+        "mean_mm": 10.88,
+        "sd_mm": 2.24,
+        "p05_mm": 7.5,
+        "min_mm": 2.86,
+        "fail_rate_pct": 0.0
+      },
+      "neck_throat": {
+        "mean_mm": 8.7,
+        "sd_mm": 1.45,
+        "p05_mm": 6.36,
+        "min_mm": 4.46,
+        "fail_rate_pct": 0.0
+      },
+      "valve_rim": {
+        "mean_mm": 41.2,
+        "sd_mm": 2.49,
+        "p05_mm": 37.21,
+        "min_mm": 34.0,
+        "fail_rate_pct": 0.0
+      }
+    }
+  },
+  "monte_carlo_eu36_108mm": {
+    "N": 500,
+    "collision_free_rate_pct": 94.0,
+    "metrics": {
+      "roof": {
+        "mean_mm": 4.94,
+        "sd_mm": 1.11,
+        "p05_mm": 3.11,
+        "fail_rate_pct": 0.0
+      },
+      "floor": {
+        "mean_mm": 3.24,
+        "sd_mm": 1.54,
+        "p05_mm": 0.41,
+        "fail_rate_pct": 3.4
+      },
+      "toe": {
+        "mean_mm": 19.63,
+        "sd_mm": 1.04,
+        "p05_mm": 17.83,
+        "fail_rate_pct": 0.0
+      },
+      "heel_spine": {
+        "mean_mm": 2.45,
+        "sd_mm": 1.65,
+        "p05_mm": 0.19,
+        "fail_rate_pct": 3.8
+      },
+      "neck_heel": {
+        "mean_mm": 12.23,
+        "sd_mm": 2.14,
+        "p05_mm": 8.88,
+        "fail_rate_pct": 0.0
+      },
+      "neck_throat": {
+        "mean_mm": 2.03,
+        "sd_mm": 1.34,
+        "p05_mm": 0.05,
+        "fail_rate_pct": 0.6
+      },
+      "valve_rim": {
+        "mean_mm": 41.19,
+        "sd_mm": 2.41,
+        "p05_mm": 37.35,
+        "fail_rate_pct": 0.0
+      }
+    }
+  }
+}
